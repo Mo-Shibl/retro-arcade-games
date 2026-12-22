@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="Floor tile B">
 <title>Floor tile B</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.g{fill:var(--px-snake,#12A06B)}.k{fill:var(--px-screen,#0B0B16)}.q{fill:var(--px-floor,#14142B)}.r{fill:var(--px-tongue,#E03131)}.p{fill:var(--px-leaf,#12A06B)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.g{fill:#12A06B}.k{fill:#0B0B16}.q{fill:#14142B}.r{fill:#E03131}.p{fill:#12A06B}</style>
 <path class="k" d="M3 3h1v1h-1zM11 11h1v1h-1z"/>
 <path class="q" d="M0 0h16v1h-16zM0 1h16v1h-16zM0 2h16v1h-16zM0 3h3v1h-3zM4 3h12v1h-12zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM0 7h16v1h-16zM0 8h16v1h-16zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h11v1h-11zM12 11h4v1h-4zM0 12h16v1h-16zM0 13h16v1h-16zM0 14h16v1h-16zM0 15h16v1h-16z"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="Bonus star">
 <title>Bonus star</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.g{fill:var(--px-snake,#12A06B)}.k{fill:var(--px-screen,#0B0B16)}.q{fill:var(--px-floor,#14142B)}.r{fill:var(--px-tongue,#E03131)}.p{fill:var(--px-leaf,#12A06B)}.f{fill:var(--px-fill,#F5B041)}.l{fill:var(--px-fill-light,#FFD98A)}.d{fill:var(--px-fill-dark,#C98410)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.g{fill:#12A06B}.k{fill:#0B0B16}.q{fill:#14142B}.r{fill:#E03131}.p{fill:#12A06B}.f{fill:#F5B041}.l{fill:#FFD98A}.d{fill:#C98410}</style>
 <path class="d" d="M8 4h1v1h-1zM12 7h1v1h-1zM11 8h1v1h-1zM10 9h1v1h-1zM10 10h1v1h-1zM6 11h5v1h-5zM5 12h1v1h-1z"/>
 <path class="f" d="M7 5h2v1h-2zM6 6h4v1h-4zM4 7h8v1h-8zM5 8h6v1h-6zM6 9h4v1h-4zM6 10h4v1h-4z"/>
 <path class="l" d="M7 3h2v1h-2zM7 4h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM2 6h4v1h-4zM10 6h4v1h-4zM3 7h1v1h-1zM4 8h1v1h-1zM5 9h1v1h-1zM5 10h1v1h-1zM5 11h1v1h-1zM4 12h1v1h-1zM10 12h2v1h-2zM4 13h1v1h-1zM11 13h1v1h-1z"/>

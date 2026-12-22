@@ -41,6 +41,7 @@ let mismatchStartedAt = 0;
 let mismatchRemainingMs = MISMATCH_DELAY_MS;
 let gameOverTimer = null;
 let statusBeforePause = "FIND ALL 8 PAIRS";
+let resumeAfterExitCancel = false;
 
 function setHidden(element, shouldHide) {
     if (!element) {
@@ -374,6 +375,13 @@ function togglePause() {
 }
 
 function openExitConfirm() {
+    if (exitOverlay && !exitOverlay.hidden) {
+        return;
+    }
+    resumeAfterExitCancel = state === "playing";
+    if (resumeAfterExitCancel) {
+        setPaused(true);
+    }
     setHidden(exitOverlay, false);
     if (exitNoButton) {
         exitNoButton.focus();
@@ -382,6 +390,10 @@ function openExitConfirm() {
 
 function closeExitConfirm() {
     setHidden(exitOverlay, true);
+    if (resumeAfterExitCancel) {
+        setPaused(false);
+        resumeAfterExitCancel = false;
+    }
     if (exitButton) {
         exitButton.focus();
     }

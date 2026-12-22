@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="Draw">
 <title>Draw</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.m{fill:var(--px-line,#8E94E0)}.n{fill:var(--px-line-dark,#5B60A8)}.g{fill:var(--px-x,#12A06B)}.b{fill:var(--px-o,#3B5BDB)}.f{fill:var(--px-fill,#F5B041)}.l{fill:var(--px-fill-light,#FFD98A)}.d{fill:var(--px-fill-dark,#C98410)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.m{fill:#8E94E0}.n{fill:#5B60A8}.g{fill:#12A06B}.b{fill:#3B5BDB}.f{fill:#F5B041}.l{fill:#FFD98A}.d{fill:#C98410}</style>
 <path class="d" d="M2 13h12v1h-12zM4 14h8v1h-8z"/>
 <path class="f" d="M4 1h8v1h-8zM2 2h1v1h-1zM6 2h8v1h-8zM1 3h1v1h-1zM3 3h12v1h-12zM1 4h1v1h-1zM3 4h12v1h-12zM1 5h3v1h-3zM12 5h3v1h-3zM1 6h3v1h-3zM12 6h3v1h-3zM1 7h14v1h-14zM1 8h14v1h-14zM1 9h3v1h-3zM12 9h3v1h-3zM1 10h3v1h-3zM12 10h3v1h-3zM1 11h14v1h-14zM1 12h14v1h-14z"/>
 <path class="l" d="M3 2h3v1h-3zM2 3h1v1h-1zM2 4h1v1h-1z"/>

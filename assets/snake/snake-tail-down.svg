@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="Snake tail tip down">
 <title>Snake tail tip down</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.g{fill:var(--px-snake,#12A06B)}.k{fill:var(--px-screen,#0B0B16)}.q{fill:var(--px-floor,#14142B)}.r{fill:var(--px-tongue,#E03131)}.p{fill:var(--px-leaf,#12A06B)}.f{fill:var(--px-fill,#12A06B)}.l{fill:var(--px-fill-light,#4FD9A0)}.d{fill:var(--px-fill-dark,#0B6E49)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.g{fill:#12A06B}.k{fill:#0B0B16}.q{fill:#14142B}.r{fill:#E03131}.p{fill:#12A06B}.f{fill:#12A06B}.l{fill:#4FD9A0}.d{fill:#0B6E49}</style>
 <path class="d" d="M2 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM3 5h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM4 7h1v1h-1zM4 8h1v1h-1zM8 8h1v1h-1zM5 9h1v1h-1zM5 10h2v1h-2zM5 11h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM6 13h1v1h-1zM7 14h1v1h-1z"/>
 <path class="f" d="M3 3h10v1h-10zM3 4h1v1h-1zM5 4h3v1h-3zM9 4h3v1h-3zM4 5h8v1h-8zM4 6h2v1h-2zM7 6h3v1h-3zM11 6h1v1h-1zM5 7h6v1h-6zM5 8h3v1h-3zM9 8h2v1h-2zM6 9h4v1h-4zM7 10h3v1h-3zM6 11h4v1h-4zM7 12h1v1h-1zM7 13h2v1h-2z"/>
 <path class="l" d="M2 2h12v1h-12zM13 3h1v1h-1zM13 4h1v1h-1zM12 5h1v1h-1zM12 6h1v1h-1zM11 7h1v1h-1zM11 8h1v1h-1zM10 9h1v1h-1zM10 10h1v1h-1zM10 11h1v1h-1zM9 12h1v1h-1zM9 13h1v1h-1zM8 14h1v1h-1z"/>

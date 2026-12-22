@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 15" width="64" height="60" shape-rendering="crispEdges" role="img" aria-label="Trophy">
 <title>Trophy</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.f{fill:var(--px-fill,#F5B041)}.l{fill:var(--px-fill-light,#FFD98A)}.d{fill:var(--px-fill-dark,#C98410)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.f{fill:#F5B041}.l{fill:#FFD98A}.d{fill:#C98410}</style>
 <path class="d" d="M3 13h10v1h-10z"/>
 <path class="f" d="M3 1h10v1h-10zM1 2h3v1h-3zM6 2h9v1h-9zM1 3h1v1h-1zM3 3h1v1h-1zM5 3h8v1h-8zM14 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM5 4h8v1h-8zM14 4h1v1h-1zM1 5h2v1h-2zM5 5h7v1h-7zM13 5h2v1h-2zM4 6h8v1h-8zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM7 10h2v1h-2zM6 11h4v1h-4zM3 12h10v1h-10z"/>
 <path class="l" d="M4 2h2v1h-2zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1z"/>

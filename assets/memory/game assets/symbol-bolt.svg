@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="56" height="56" shape-rendering="crispEdges" role="img" aria-label="Bolt">
 <title>Bolt</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.n{fill:var(--px-card-shade,#5B60A8)}.k{fill:var(--px-screen,#0B0B16)}.r{fill:var(--px-red,#E03131)}.f{fill:var(--px-fill,#18B8C4)}.l{fill:var(--px-fill-light,#6BE6EE)}.d{fill:var(--px-fill-dark,#0E7C86)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.n{fill:#5B60A8}.k{fill:#0B0B16}.r{fill:#E03131}.f{fill:#18B8C4}.l{fill:#6BE6EE}.d{fill:#0E7C86}</style>
 <path class="d" d="M8 3h1v1h-1zM7 4h1v1h-1zM7 5h1v1h-1zM4 7h2v1h-2zM9 7h1v1h-1zM8 8h1v1h-1zM6 9h2v1h-2z"/>
 <path class="f" d="M6 5h1v1h-1zM5 6h3v1h-3zM6 7h3v1h-3zM7 8h1v1h-1z"/>
 <path class="l" d="M9 1h1v1h-1zM8 2h1v1h-1zM7 3h1v1h-1zM6 4h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1zM8 6h3v1h-3zM3 7h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1zM5 10h1v1h-1zM4 11h1v1h-1z"/>

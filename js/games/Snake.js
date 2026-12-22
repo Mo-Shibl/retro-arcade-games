@@ -12,7 +12,7 @@ const exitButton = document.getElementById("snake-exit-btn");
 const exitYesButton = document.getElementById("snake-exit-yes");
 const exitNoButton = document.getElementById("snake-exit-no");
 const pauseButton = document.getElementById("snake-pause-btn");
-const scoreBar = document.getElementById("snake-score-bar");
+const applesCountEl = document.getElementById("snake-apples-count");
 const statusText = document.getElementById("snake-status-text");
 
 const images = {};
@@ -35,6 +35,7 @@ let bonusFood = null;
 let bonusExpiresAt = 0;
 let score = 0;
 let state = "menu";
+let resumeAfterExitCancel = false;
 let lastStep = 0;
 let lastBonusAt = 0;
 let gameOverTimer = null;
@@ -58,11 +59,9 @@ for (const name of ["up", "down", "left", "right"]) {
     loadImage("tail-" + name, "snake-tail-" + name + ".svg");
 }
 
-function updateScore() {
-    if (scoreBar) {
-        scoreBar.style.setProperty("--progress", String(Math.min(score, 10) / 10));
-        scoreBar.setAttribute("aria-valuenow", String(Math.min(score, 10)));
-        scoreBar.setAttribute("aria-label", "Snake score: " + score);
+function updateAppleCount() {
+    if (applesCountEl) {
+        applesCountEl.textContent = "APPLES: " + score;
     }
 }
 
@@ -102,7 +101,7 @@ function resetGame(startDirection) {
     bonusExpiresAt = 0;
     lastBonusAt = performance.now();
     food = randomEmptyCell();
-    updateScore();
+    updateAppleCount();
 }
 
 function startGame(startDirection) {
@@ -132,12 +131,21 @@ function togglePause() {
 
 function openExitConfirm() {
     if (!exitOverlay) return;
+    if (!exitOverlay.hidden) return;
+    resumeAfterExitCancel = state === "playing";
+    if (resumeAfterExitCancel) {
+        setPaused(true);
+    }
     exitOverlay.hidden = false;
     if (exitNoButton) exitNoButton.focus();
 }
 
 function closeExitConfirm() {
     if (exitOverlay) exitOverlay.hidden = true;
+    if (resumeAfterExitCancel) {
+        setPaused(false);
+        resumeAfterExitCancel = false;
+    }
     if (exitButton) exitButton.focus();
 }
 
@@ -151,6 +159,7 @@ function finishGame() {
     sessionStorage.setItem("arcadeMode", "solo");
     sessionStorage.setItem("selectedGame", "snake");
     sessionStorage.setItem("soloScore", String(score));
+    sessionStorage.setItem("snakeApples", String(score));
     gameOverTimer = window.setTimeout(function () {
         gameOverTimer = null;
         window.location.href = "../game-over.html";
@@ -199,11 +208,11 @@ function stepGame(now) {
     if (eatsApple) {
         score += 1;
         food = randomEmptyCell();
-        updateScore();
+        updateAppleCount();
     } else if (eatsBonus) {
         score += 3;
         bonusFood = null;
-        updateScore();
+        updateAppleCount();
     } else {
         snake.pop();
     }

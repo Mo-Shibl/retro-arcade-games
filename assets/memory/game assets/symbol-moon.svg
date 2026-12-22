@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="56" height="56" shape-rendering="crispEdges" role="img" aria-label="Moon">
 <title>Moon</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.n{fill:var(--px-card-shade,#5B60A8)}.k{fill:var(--px-screen,#0B0B16)}.r{fill:var(--px-red,#E03131)}.f{fill:var(--px-fill,#3B5BDB)}.l{fill:var(--px-fill-light,#7C93F5)}.d{fill:var(--px-fill-dark,#2540A8)}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.n{fill:#5B60A8}.k{fill:#0B0B16}.r{fill:#E03131}.f{fill:#3B5BDB}.l{fill:#7C93F5}.d{fill:#2540A8}</style>
 <path class="d" d="M5 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1zM4 11h1v1h-1zM9 11h2v1h-2zM6 12h3v1h-3z"/>
 <path class="f" d="M3 3h1v1h-1zM3 4h1v1h-1zM2 5h2v1h-2zM2 6h2v1h-2zM2 7h2v1h-2zM2 8h3v1h-3zM3 9h3v1h-3zM3 10h4v1h-4zM5 11h4v1h-4z"/>
 <path class="l" d="M5 1h2v1h-2zM3 2h2v1h-2zM2 3h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM1 6h1v1h-1zM1 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM2 10h1v1h-1zM7 10h5v1h-5zM3 11h1v1h-1zM5 12h1v1h-1z"/>

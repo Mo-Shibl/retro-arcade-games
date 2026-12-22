@@ -2,3 +2,18 @@
     padding: var(--spacing-md);
 }
 
+.snake-apples-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    image-rendering: pixelated;
+}
+
+.snake-apples-count {
+    color: var(--text-color);
+    font-family: var(--pixel);
+    font-size: 16px;
+    line-height: 1.6;
+    white-space: nowrap;
+}
+

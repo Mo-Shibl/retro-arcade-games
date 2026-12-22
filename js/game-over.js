@@ -3,10 +3,9 @@ const SOLO_TARGET = 10;
 const gameoverStatsBar = document.getElementById("gameover-stats-bar");
 const playAgainBtn = document.getElementById("play-again-btn");
 const homeBtn = document.getElementById("home-btn");
-const gameoverTitle = document.getElementById("gameover-title");
 const gameoverTrophy = document.getElementById("gameover-trophy");
 const gameoverBarWrap = document.getElementById("gameover-bar-wrap");
-const snakeGameoverIcon = document.getElementById("snake-gameover-icon");
+const snakeGameoverApple = document.getElementById("snake-gameover-apple");
 const snakeFinalScore = document.getElementById("snake-final-score");
 const memoryFinalScore = document.getElementById("memory-final-score");
 const selectedGame = sessionStorage.getItem("selectedGame");
@@ -27,12 +26,23 @@ function getSavedSoloScore() {
 
 function showFinalScore() {
     if (selectedGame === "memory") {
-        if (gameoverTitle) gameoverTitle.textContent = "Memory complete";
         if (gameoverBarWrap) gameoverBarWrap.hidden = true;
         const pairs = Number(sessionStorage.getItem("memoryPairs") || 0);
         if (memoryFinalScore) {
             memoryFinalScore.textContent = "PAIRS FOUND: " + pairs + " / 8";
             memoryFinalScore.hidden = false;
+        }
+        return;
+    }
+
+    if (selectedGame === "snake") {
+        if (gameoverTrophy) gameoverTrophy.setAttribute("hidden", "");
+        if (snakeGameoverApple) snakeGameoverApple.hidden = false;
+        if (gameoverBarWrap) gameoverBarWrap.hidden = true;
+        if (snakeFinalScore) {
+            const appleScore = Number(sessionStorage.getItem("snakeApples") || 0);
+            snakeFinalScore.textContent = "APPLES: " + appleScore;
+            snakeFinalScore.hidden = false;
         }
         return;
     }
@@ -44,17 +54,6 @@ function showFinalScore() {
     gameoverStatsBar.style.setProperty("--progress", String(finalScore / SOLO_TARGET));
     gameoverStatsBar.setAttribute("aria-valuenow", String(finalScore));
     gameoverStatsBar.setAttribute("aria-label", "Final solo score: " + finalScore + " out of " + SOLO_TARGET);
-
-    if (selectedGame === "snake") {
-        if (gameoverTitle) gameoverTitle.textContent = "Snake game over";
-        if (gameoverTrophy) gameoverTrophy.setAttribute("hidden", "");
-        if (snakeGameoverIcon) snakeGameoverIcon.hidden = false;
-        if (snakeFinalScore) {
-            snakeFinalScore.textContent = "APPLES: " + Number(sessionStorage.getItem("soloScore") || 0);
-            snakeFinalScore.hidden = false;
-        }
-        gameoverStatsBar.setAttribute("aria-label", "Snake score: " + Number(sessionStorage.getItem("soloScore") || 0));
-    }
 }
 
 function restartSoloGame() {

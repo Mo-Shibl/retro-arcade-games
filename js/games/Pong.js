@@ -54,6 +54,7 @@ let ballSpeed = 5;
 let keys = {};
 let gameOverTimer = null;
 let statusBeforePause = "PRESS SPACE TO START";
+let resumeAfterExitCancel = false;
 
 const paddle1 = {
     x: 44,
@@ -190,6 +191,13 @@ function togglePause() {
 }
 
 function openExitConfirm() {
+    if (exitOverlay && !exitOverlay.hidden) {
+        return;
+    }
+    resumeAfterExitCancel = state === "playing";
+    if (resumeAfterExitCancel) {
+        setPaused(true);
+    }
     if (exitOverlay) {
         exitOverlay.hidden = false;
         if (confirmExitNo) confirmExitNo.focus();
@@ -198,6 +206,10 @@ function openExitConfirm() {
 
 function closeExitConfirm() {
     if (exitOverlay) exitOverlay.hidden = true;
+    if (resumeAfterExitCancel) {
+        setPaused(false);
+        resumeAfterExitCancel = false;
+    }
     if (exitBtn) exitBtn.focus();
 }
 

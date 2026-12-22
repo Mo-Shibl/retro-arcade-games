@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 10" width="192" height="40" shape-rendering="crispEdges" role="img" aria-label="Stats bar (player 1)">
 <title>Stats bar (player 1)</title>
-<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.f{fill:var(--px-fill,#12A06B)}.l{fill:var(--px-fill-light,#4FD9A0)}.d{fill:var(--px-fill-dark,#0B6E49)}.px-bar-fill{transform-box:fill-box;transform-origin:left center;transform:scaleX(var(--progress,0.45))}</style>
+<style>.o{fill:#1B1B2F}.w{fill:#FFFFFF}.e{fill:#EDEDF5}.f{fill:#12A06B}.l{fill:#4FD9A0}.d{fill:#0B6E49}.px-bar-fill{transform-box:fill-box;transform-origin:left center;transform:scaleX(var(--progress,0.45))}</style>
 <path class="e" d="M1 1h46v1h-46zM1 2h46v1h-46zM1 3h46v1h-46zM1 4h46v1h-46zM1 5h46v1h-46zM1 6h46v1h-46zM1 7h46v1h-46zM1 8h46v1h-46z"/>
 <path class="o" d="M1 0h46v1h-46zM0 1h1v1h-1zM47 1h1v1h-1zM0 2h1v1h-1zM47 2h1v1h-1zM0 3h1v1h-1zM47 3h1v1h-1zM0 4h1v1h-1zM47 4h1v1h-1zM0 5h1v1h-1zM47 5h1v1h-1zM0 6h1v1h-1zM47 6h1v1h-1zM0 7h1v1h-1zM47 7h1v1h-1zM0 8h1v1h-1zM47 8h1v1h-1zM1 9h46v1h-46z"/>
 <g class="px-bar-fill"><rect class="f" x="1" y="1" width="46" height="8"/><rect class="l" x="1" y="1" width="46" height="2"/><rect class="d" x="1" y="7" width="46" height="2"/></g>

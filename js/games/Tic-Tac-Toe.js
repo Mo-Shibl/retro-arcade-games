@@ -54,6 +54,7 @@ let currentTurn = "X";
 let p1Score = 0;
 let p2Score = 0;
 let isPaused = false;
+let resumeAfterExitCancel = false;
 let isRoundLocked = false;
 let nextRoundTimer = null;
 
@@ -364,6 +365,13 @@ function togglePause() {
 }
 
 function openExitConfirm() {
+    if (exitOverlay && !exitOverlay.hidden) {
+        return;
+    }
+    resumeAfterExitCancel = !isPaused;
+    if (resumeAfterExitCancel) {
+        setPaused(true);
+    }
     if (exitOverlay) {
         exitOverlay.hidden = false;
     }
@@ -375,6 +383,10 @@ function openExitConfirm() {
 function closeExitConfirm() {
     if (exitOverlay) {
         exitOverlay.hidden = true;
+    }
+    if (resumeAfterExitCancel) {
+        setPaused(false);
+        resumeAfterExitCancel = false;
     }
     if (exitBtn) {
         exitBtn.focus();
@@ -400,9 +412,13 @@ function moveBoardFocus(currentIndex, dx, dy) {
 function handleGameKeyDown(event) {
     const dialogOpen = exitOverlay && !exitOverlay.hidden;
 
-    if (event.key === "Escape" && dialogOpen) {
+    if (event.key === "Escape") {
         event.preventDefault();
-        closeExitConfirm();
+        if (dialogOpen) {
+            closeExitConfirm();
+        } else {
+            openExitConfirm();
+        }
         return;
     }
 
