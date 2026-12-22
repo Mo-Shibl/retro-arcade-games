@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Multiplayer Games</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="vertical-container" data-mode="duo">
+
+        <h1 class="page-title">Multiplayer Games</h1>
+
+        <section class="arcade-card home-card" aria-label="Multiplayer game selection">
+            <div class="card-top-bar home-top-bar">
+                <button type="button" class="icon-btn back-btn" id="back-to-options" aria-label="Back to Game options" title="Back to Game options">
+                    <svg class="px-svg icon-back" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-back"></use></svg>
+                </button>
+
+                <div class="duo-players-strip" aria-label="Players">
+                    <div class="player-badge-chip player-chip-1">
+                        <svg class="px-svg icon-player-sm icon-player-1" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-1"></use></svg>
+                        <span class="player-chip-name" id="p1-display-name">Player 1</span>
+                    </div>
+
+                    <span class="vs-label">VS</span>
+
+                    <div class="player-badge-chip player-chip-2">
+                        <svg class="px-svg icon-player-sm icon-player-2" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-2"></use></svg>
+                        <span class="player-chip-name" id="p2-display-name">Player 2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-layout">
+                <!-- Left: 2x3 Game Thumbnails Grid -->
+                <div class="games-grid" role="listbox" aria-label="Available games">
+                    <button type="button" class="game-tile is-selected" data-index="0" data-game="pong" data-href="games/Pong.html" aria-selected="true">
+                        <img class="px-svg icon-thumb" src="assets/pong/thumb-pong.svg" alt="" shape-rendering="crispEdges">
+                        <span class="tile-label">Pong</span>
+                    </button>
+
+                    <button type="button" class="game-tile" data-index="1" data-game="tic-tac-toe" data-href="games/Tic-Tac-Toe.html" aria-selected="false">
+                        <svg class="px-svg icon-thumb icon-thumb-ttt" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-thumb-ttt"></use></svg>
+                        <span class="tile-label">Tic-Tac-Toe</span>
+                    </button>
+
+                    <button type="button" class="game-tile" data-index="2" data-game="memory" data-href="games/Memory.html" aria-selected="false">
+                        <img class="px-svg icon-thumb" src="assets/memory/game%20assets/thumb-memory.svg" alt="">
+                        <span class="tile-label">Memory</span>
+                    </button>
+
+                    <button type="button" class="game-tile is-disabled" data-index="3" data-game="" disabled aria-disabled="true" aria-selected="false">
+                        <svg class="px-svg icon-thumb" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-game-thumb"></use></svg>
+                        <span class="tile-label">Soon</span>
+                    </button>
+
+                    <button type="button" class="game-tile is-disabled" data-index="4" data-game="" disabled aria-disabled="true" aria-selected="false">
+                        <svg class="px-svg icon-thumb" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-game-thumb"></use></svg>
+                        <span class="tile-label">Soon</span>
+                    </button>
+
+                    <button type="button" class="game-tile is-disabled" data-index="5" data-game="" disabled aria-disabled="true" aria-selected="false">
+                        <svg class="px-svg icon-thumb" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-game-thumb"></use></svg>
+                        <span class="tile-label">Soon</span>
+                    </button>
+                </div>
+
+                <!-- Right: Animated Game Name + Start Button + 4-way Arcade Arrows -->
+                <div class="home-controls">
+                    <div class="game-name-box" aria-live="polite">
+                        <span class="game-name-text" id="selected-game-name">Pong</span>
+                    </div>
+
+                    <div class="controls-lower">
+                        <div class="dpad-grid" role="group" aria-label="Navigate games">
+                            <button type="button" class="icon-btn arrow-btn arrow-up" id="arrow-up" aria-label="Previous row">
+                                <svg class="px-svg icon-arrow" viewBox="0 0 16 15" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+                            </button>
+
+                            <button type="button" class="icon-btn arrow-btn arrow-left" id="arrow-left" aria-label="Previous game">
+                                <svg class="px-svg icon-arrow" viewBox="0 0 15 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-arrow-left"></use></svg>
+                            </button>
+
+                            <button type="button" class="icon-btn arrow-btn arrow-right" id="arrow-right" aria-label="Next game">
+                                <svg class="px-svg icon-arrow" viewBox="0 0 15 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                            </button>
+
+                            <button type="button" class="icon-btn arrow-btn arrow-down" id="arrow-down" aria-label="Next row">
+                                <svg class="px-svg icon-arrow" viewBox="0 0 16 15" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+                            </button>
+                        </div>
+
+                        <div class="start-btn-wrap">
+                            <button type="button" class="icon-btn play-btn" id="start-game-btn" aria-label="Start game" title="Start game">
+                                <svg class="px-svg icon-btn-play" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-play"></use></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/icons.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+</html>

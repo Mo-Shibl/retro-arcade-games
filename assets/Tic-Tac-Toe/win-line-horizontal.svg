@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 6" width="192" height="24" shape-rendering="crispEdges" role="img" aria-label="Win line horizontal">
+<title>Win line horizontal</title>
+<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.m{fill:var(--px-line,#8E94E0)}.n{fill:var(--px-line-dark,#5B60A8)}.g{fill:var(--px-x,#12A06B)}.b{fill:var(--px-o,#3B5BDB)}.f{fill:var(--px-fill,#F5B041)}.l{fill:var(--px-fill-light,#FFD98A)}.d{fill:var(--px-fill-dark,#C98410)}</style>
+<path class="d" d="M46 3h1v1h-1zM3 4h43v1h-43z"/>
+<path class="f" d="M2 2h44v1h-44zM2 3h44v1h-44z"/>
+<path class="l" d="M2 1h44v1h-44zM1 2h1v1h-1zM46 2h1v1h-1zM1 3h1v1h-1zM2 4h1v1h-1z"/>
+<path class="o" d="M2 0h44v1h-44zM1 1h1v1h-1zM46 1h1v1h-1zM0 2h1v1h-1zM47 2h1v1h-1zM0 3h1v1h-1zM47 3h1v1h-1zM1 4h1v1h-1zM46 4h1v1h-1zM2 5h44v1h-44z"/>
+</svg>

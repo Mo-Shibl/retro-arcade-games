@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Winner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="vertical-container" data-screen="winner">
+
+        <h1 class="page-title" id="winner-page-title">Winner</h1>
+
+        <section class="arcade-card winner-card" aria-label="Multiplayer match result">
+            <div class="winner-layout">
+
+                <!-- Left: Winner / Draw Card -->
+                <div class="winner-showcase-card" id="winner-showcase-card">
+                    <!-- Single Winner View -->
+                    <div class="winner-single" id="winner-single-view">
+                        <svg class="px-svg icon-winner-crown" viewBox="0 0 14 9" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-crown"></use></svg>
+
+                        <svg class="px-svg icon-winner-player icon-player-1" id="winner-p1-icon" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-1"></use></svg>
+
+                        <svg class="px-svg icon-winner-player icon-player-2" id="winner-p2-icon" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true" hidden><use href="#icon-player-2"></use></svg>
+
+                        <p class="winner-name" id="winner-name">Player 1</p>
+
+                        <svg class="px-svg icon-winner-trophy" viewBox="0 0 16 15" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-trophy"></use></svg>
+                    </div>
+
+                    <!-- Tie / Draw View -->
+                    <div class="winner-draw" id="winner-draw-view" hidden>
+                        <p class="draw-title">DRAW</p>
+
+                        <div class="draw-players-row">
+                            <div class="draw-player-col">
+                                <svg class="px-svg icon-draw-player icon-player-1" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-1"></use></svg>
+                                <p class="draw-player-name" id="draw-p1-name">Player 1</p>
+                            </div>
+
+                            <div class="draw-player-col">
+                                <svg class="px-svg icon-draw-player icon-player-2" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-2"></use></svg>
+                                <p class="draw-player-name" id="draw-p2-name">Player 2</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Rematch & Back to Home Page -->
+                <div class="winner-actions">
+                    <button type="button" class="icon-btn end-action-btn" id="rematch-btn" aria-label="Rematch" title="Rematch">
+                        <svg class="px-svg icon-btn-restart" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-restart"></use></svg>
+                    </button>
+
+                    <button type="button" class="icon-btn end-action-btn" id="winner-home-btn" aria-label="Back to home page" title="Back to home page">
+                        <svg class="px-svg icon-btn-home" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-home"></use></svg>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/icons.js"></script>
+    <script src="js/winner.js"></script>
+
+</body>
+</html>

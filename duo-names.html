@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Players' Names</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="vertical-container">
+
+        <h1 class="page-title">Multiplayer</h1>
+
+        <section class="arcade-card names-card" aria-labelledby="names-heading">
+            <div class="card-top-bar">
+                <button type="button" class="icon-btn back-btn" id="back-to-options" aria-label="Back to Game options" title="Back to Game options">
+                    <svg class="px-svg icon-back" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-back"></use></svg>
+                </button>
+            </div>
+
+            <h2 class="section-heading" id="names-heading">Enter your names:</h2>
+
+            <form class="names-form" id="duo-names-form" novalidate>
+                <div class="names-inputs">
+                    <div class="player-input-row">
+                        <svg class="px-svg icon-player icon-player-1" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-1"></use></svg>
+                        <label class="sr-only" for="player1-name">Player 1 name</label>
+                        <input
+                            type="text"
+                            id="player1-name"
+                            name="player1Name"
+                            class="arcade-input input-p1"
+                            placeholder="Player 1 name"
+                            maxlength="16"
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <div class="player-input-row">
+                        <svg class="px-svg icon-player icon-player-2" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-2"></use></svg>
+                        <label class="sr-only" for="player2-name">Player 2 name</label>
+                        <input
+                            type="text"
+                            id="player2-name"
+                            name="player2Name"
+                            class="arcade-input input-p2"
+                            placeholder="Player 2 name"
+                            maxlength="16"
+                            autocomplete="off"
+                        >
+                    </div>
+                </div>
+
+                <div class="names-submit">
+                    <button type="submit" class="icon-btn play-btn" aria-label="Continue to games" title="Continue to games">
+                        <svg class="px-svg icon-btn-play" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-play"></use></svg>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="js/icons.js"></script>
+    <script src="js/duo-names.js"></script>
+
+</body>
+</html>

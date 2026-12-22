@@ -1,0 +1,128 @@
+.memory-viewport {
+    padding: var(--spacing-md);
+}
+
+.memory-stage {
+    gap: var(--spacing-md);
+}
+
+.memory-board {
+    width: min(100%, 536px);
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.memory-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.memory-card:focus-visible {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 3px;
+    z-index: 2;
+}
+
+.memory-card:disabled {
+    cursor: default;
+}
+
+.memory-card img {
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+    image-rendering: pixelated;
+}
+
+.memory-card-back,
+.memory-card-slot,
+.memory-card-photo,
+.memory-card-frame,
+.memory-card-selected,
+.memory-card-match {
+    display: none;
+}
+
+.memory-card-back,
+.memory-card-slot,
+.memory-card-frame {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.memory-card-back {
+    display: block;
+}
+
+.memory-card-photo {
+    left: 15.625%;
+    top: 15.625%;
+    width: 68.75%;
+    height: 68.75%;
+    object-fit: cover;
+}
+
+.memory-card-selected {
+    inset: -6.25%;
+    width: 112.5%;
+    height: 112.5%;
+}
+
+.memory-card-match {
+    left: 25%;
+    top: 25%;
+    width: 50%;
+    height: 50%;
+}
+
+.memory-card.is-face-up .memory-card-back {
+    display: none;
+}
+
+.memory-card.is-face-up .memory-card-photo,
+.memory-card.is-face-up .memory-card-frame {
+    display: block;
+}
+
+.memory-card.is-selected .memory-card-selected {
+    display: block;
+}
+
+.memory-card.is-matched .memory-card-photo,
+.memory-card.is-matched .memory-card-frame,
+.memory-card.is-matched .memory-card-selected {
+    display: none;
+}
+
+.memory-card.is-matched .memory-card-back {
+    display: none;
+}
+
+.memory-card.is-matched .memory-card-slot,
+.memory-card.is-matched .memory-card-match {
+    display: block;
+}
+
+.memory-duo-panel .duo-stat-row.is-active-turn {
+    border-color: var(--primary-color);
+    background-color: rgba(11, 16, 38, 0.55);
+}
+
+@media (max-width: 640px) {
+    .memory-viewport {
+        min-height: 0;
+        padding: var(--spacing-sm);
+    }
+
+    .memory-board {
+        gap: 6px;
+    }
+
+}

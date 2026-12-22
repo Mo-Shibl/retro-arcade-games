@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/Tic-Tac-Toe.css">
+</head>
+
+<body>
+
+    <main class="vertical-container" data-screen="tic-tac-toe">
+
+        <h1 class="page-title">Tic-Tac-Toe</h1>
+
+        <section class="arcade-card game-card" aria-label="Tic-Tac-Toe game interface">
+            <div class="game-layout">
+
+                <!-- Left: Tic-Tac-Toe Board Viewport + Overlays -->
+                <div class="game-viewport ttt-viewport">
+                    <div class="game-stage">
+                        <div class="game-status-bar" aria-live="polite">
+                            <svg class="px-svg game-status-icon ttt-status-icon icon-mark-x" id="status-icon-x" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-ttt-x"></use></svg>
+                            <svg class="px-svg game-status-icon ttt-status-icon icon-mark-o" id="status-icon-o" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" hidden><use href="#icon-ttt-o"></use></svg>
+                            <svg class="px-svg game-status-icon ttt-status-icon icon-draw-badge" id="status-icon-draw" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" hidden><use href="#icon-ttt-draw"></use></svg>
+                            <span class="game-status-text" id="ttt-status-text">Player 1's turn</span>
+                        </div>
+
+                        <div class="ttt-board-wrap">
+                            <!-- 46x46 hash grid -->
+                            <svg class="px-svg ttt-board-bg" viewBox="0 0 46 46" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-ttt-board"></use></svg>
+
+                            <!-- 3x3 interactive cells populated cleanly by Tic-Tac-Toe.js -->
+                            <div class="ttt-cells-grid" id="ttt-board" role="grid" aria-label="Tic-Tac-Toe 3 by 3 board"></div>
+
+                            <!-- Win strike line overlays -->
+                            <div class="ttt-win-layer" aria-hidden="true">
+                                <svg class="px-svg ttt-win-line ttt-win-h" id="win-line-h" viewBox="0 0 48 6" shape-rendering="crispEdges" hidden><use href="#icon-ttt-win-h"></use></svg>
+                                <svg class="px-svg ttt-win-line ttt-win-v" id="win-line-v" viewBox="0 0 6 48" shape-rendering="crispEdges" hidden><use href="#icon-ttt-win-v"></use></svg>
+                                <svg class="px-svg ttt-win-line ttt-win-diag" id="win-line-dd" viewBox="0 0 48 48" shape-rendering="crispEdges" hidden><use href="#icon-ttt-win-dd"></use></svg>
+                                <svg class="px-svg ttt-win-line ttt-win-diag" id="win-line-du" viewBox="0 0 48 48" shape-rendering="crispEdges" hidden><use href="#icon-ttt-win-du"></use></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="viewport-overlay paused-overlay" id="paused-overlay" hidden>
+                        <p class="overlay-title">PAUSED</p>
+                    </div>
+
+                    <div class="viewport-overlay exit-overlay" id="exit-confirm-overlay" role="dialog" aria-modal="true" aria-labelledby="exit-dialog-title" hidden>
+                        <div class="exit-dialog">
+                            <p class="overlay-title exit-title" id="exit-dialog-title">Leave game?</p>
+                            <div class="exit-dialog-actions">
+                                <button type="button" class="arcade-btn arcade-btn-danger" id="confirm-exit-yes">Yes</button>
+                                <button type="button" class="arcade-btn arcade-btn-neutral" id="confirm-exit-no">No</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Duo Stats + Pause / Exit Controls -->
+                <aside class="game-sidebar" aria-label="Game stats and controls">
+                    <div class="stats-panel duo-stats-panel">
+                        <!-- Player 1 Row -->
+                        <div class="duo-stat-row is-active-turn" id="duo-p1-row">
+                            <div class="duo-player-identity">
+                                <span class="crown-slot">
+                                    <svg class="px-svg icon-crown" id="duo-p1-crown" viewBox="0 0 14 9" shape-rendering="crispEdges" aria-label="Leading player"><use href="#icon-crown"></use></svg>
+                                </span>
+                                <svg class="px-svg duo-player-icon icon-player-1" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-1"></use></svg>
+                                <span class="duo-player-name" id="duo-p1-name">Player 1</span>
+                            </div>
+
+                            <div class="stats-bar-wrap">
+                                <svg class="px-svg stats-bar icon-stats-green" id="duo-p1-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Player 1 score progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                            </div>
+                        </div>
+
+                        <!-- Player 2 Row -->
+                        <div class="duo-stat-row" id="duo-p2-row">
+                            <div class="duo-player-identity">
+                                <span class="crown-slot">
+                                    <svg class="px-svg icon-crown" id="duo-p2-crown" viewBox="0 0 14 9" shape-rendering="crispEdges" aria-label="Leading player"><use href="#icon-crown"></use></svg>
+                                </span>
+                                <svg class="px-svg duo-player-icon icon-player-2" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-2"></use></svg>
+                                <span class="duo-player-name" id="duo-p2-name">Player 2</span>
+                            </div>
+
+                            <div class="stats-bar-wrap">
+                                <svg class="px-svg stats-bar icon-stats-blue" id="duo-p2-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Player 2 score progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="game-action-buttons">
+                        <button type="button" class="icon-btn game-ctrl-btn" id="pause-btn" aria-pressed="false" aria-label="Pause game" title="Pause game">
+                            <svg class="px-svg icon-btn-pause icon-when-running" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-pause"></use></svg>
+                            <svg class="px-svg icon-btn-play icon-when-paused" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-play"></use></svg>
+                        </button>
+
+                        <button type="button" class="icon-btn game-ctrl-btn" id="exit-btn" aria-label="Exit game" title="Exit game">
+                            <svg class="px-svg icon-btn-exit" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-exit"></use></svg>
+                        </button>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/icons.js"></script>
+    <script src="../js/games/Tic-Tac-Toe.js"></script>
+
+</body>
+</html>

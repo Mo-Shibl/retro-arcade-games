@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="Brick wall tile">
+<title>Brick wall tile</title>
+<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.g{fill:var(--px-snake,#12A06B)}.k{fill:var(--px-screen,#0B0B16)}.q{fill:var(--px-floor,#14142B)}.r{fill:var(--px-tongue,#E03131)}.p{fill:var(--px-leaf,#12A06B)}.f{fill:var(--px-fill,#C2563B)}.l{fill:var(--px-fill-light,#E08A6C)}.d{fill:var(--px-fill-dark,#8E3A27)}</style>
+<path class="d" d="M0 2h7v1h-7zM8 2h7v1h-7zM0 6h3v1h-3zM4 6h7v1h-7zM12 6h4v1h-4zM0 10h7v1h-7zM8 10h7v1h-7zM0 14h3v1h-3zM4 14h7v1h-7zM12 14h4v1h-4z"/>
+<path class="f" d="M0 1h7v1h-7zM8 1h7v1h-7zM0 5h3v1h-3zM4 5h7v1h-7zM12 5h4v1h-4zM0 9h7v1h-7zM8 9h7v1h-7zM0 13h3v1h-3zM4 13h7v1h-7zM12 13h4v1h-4z"/>
+<path class="l" d="M0 0h7v1h-7zM8 0h7v1h-7zM0 4h3v1h-3zM4 4h7v1h-7zM12 4h4v1h-4zM0 8h7v1h-7zM8 8h7v1h-7zM0 12h3v1h-3zM4 12h7v1h-7zM12 12h4v1h-4z"/>
+<path class="o" d="M7 0h1v1h-1zM15 0h1v1h-1zM7 1h1v1h-1zM15 1h1v1h-1zM7 2h1v1h-1zM15 2h1v1h-1zM0 3h16v1h-16zM3 4h1v1h-1zM11 4h1v1h-1zM3 5h1v1h-1zM11 5h1v1h-1zM3 6h1v1h-1zM11 6h1v1h-1zM0 7h16v1h-16zM7 8h1v1h-1zM15 8h1v1h-1zM7 9h1v1h-1zM15 9h1v1h-1zM7 10h1v1h-1zM15 10h1v1h-1zM0 11h16v1h-16zM3 12h1v1h-1zM11 12h1v1h-1zM3 13h1v1h-1zM11 13h1v1h-1zM3 14h1v1h-1zM11 14h1v1h-1zM0 15h16v1h-16z"/>
+</svg>

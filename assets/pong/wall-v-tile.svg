@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 8" width="12" height="32" shape-rendering="crispEdges" role="img" aria-label="Wall tile vertical">
+<title>Wall tile vertical</title>
+<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.g{fill:var(--px-p1,#12A06B)}.b{fill:var(--px-p2,#3B5BDB)}.k{fill:var(--px-screen,#0B0B16)}</style>
+<path class="w" d="M0 0h3v1h-3zM0 1h3v1h-3zM0 2h3v1h-3zM0 3h3v1h-3zM0 4h3v1h-3zM0 5h3v1h-3zM0 6h3v1h-3zM0 7h3v1h-3z"/>
+</svg>

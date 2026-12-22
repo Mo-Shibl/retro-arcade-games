@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Game Over</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="vertical-container" data-screen="game-over">
+
+        <h1 class="page-title" id="gameover-title">Game over</h1>
+
+        <section class="arcade-card gameover-card" aria-label="Solo game summary">
+            <div class="gameover-stats-row">
+                <svg class="px-svg icon-trophy-lg" id="gameover-trophy" viewBox="0 0 16 15" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-trophy"></use></svg>
+                <img class="snake-gameover-icon" id="snake-gameover-icon" src="assets/snake/icon-skull.svg" alt="" hidden>
+
+                <div class="gameover-bar-wrap" id="gameover-bar-wrap">
+                    <svg class="px-svg stats-bar icon-stats-orange" id="gameover-stats-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Final solo score progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                </div>
+                <p class="snake-final-score" id="snake-final-score" hidden></p>
+                <p class="memory-final-score" id="memory-final-score" hidden></p>
+            </div>
+
+            <div class="gameover-actions">
+                <button type="button" class="icon-btn end-action-btn" id="play-again-btn" aria-label="Play again" title="Play again">
+                    <svg class="px-svg icon-btn-restart" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-restart"></use></svg>
+                </button>
+
+                <button type="button" class="icon-btn end-action-btn" id="home-btn" aria-label="Back to home page" title="Back to home page">
+                    <svg class="px-svg icon-btn-home" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-home"></use></svg>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/icons.js"></script>
+    <script src="js/game-over.js"></script>
+
+</body>
+</html>

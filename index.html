@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Game Options</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="vertical-container">
+
+        <h1 class="page-title">Game options</h1>
+
+        <section class="options-stage" aria-label="Choose game mode">
+            <div class="horizontal-container">
+
+                <!-- Solo Mode -->
+                <button type="button" class="box box-solo" id="solo">
+                    <span class="icon-area">
+                        <svg class="person solo-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-person-solo"></use></svg>
+                    </span>
+                    <span class="title-area">
+                        <span class="card-title">Solo</span>
+                    </span>
+                </button>
+
+                <!-- Multiplayer Mode -->
+                <button type="button" class="box box-duo" id="duo">
+                    <span class="icon-area">
+                        <svg class="person multiplayer-icon" viewBox="0 0 24 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-person-duo"></use></svg>
+                    </span>
+                    <span class="title-area">
+                        <span class="card-title">Multiplayer</span>
+                    </span>
+                </button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/icons.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

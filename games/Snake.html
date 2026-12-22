@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Snake</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/Snake.css">
+</head>
+
+<body>
+
+    <main class="vertical-container" data-screen="snake">
+
+        <h1 class="page-title">Snake</h1>
+
+        <section class="arcade-card game-card" aria-label="Snake game interface">
+            <div class="game-layout">
+                <div class="game-viewport snake-viewport">
+                    <div class="game-stage">
+                        <div class="game-status-bar" aria-live="polite">
+                            <img class="game-status-icon" src="../assets/snake/snake-head-right.svg" alt="">
+                            <span class="game-status-text" id="snake-status-text">SPACE OR DIRECTION TO START</span>
+                        </div>
+                        <canvas class="game-canvas" id="snake-canvas" width="640" height="400" aria-label="Snake game board"></canvas>
+                    </div>
+
+                    <div class="viewport-overlay paused-overlay" id="snake-paused-overlay" hidden>
+                        <p class="overlay-title">PAUSED</p>
+                    </div>
+
+                    <div class="viewport-overlay exit-overlay" id="snake-exit-overlay" role="dialog" aria-modal="true" aria-labelledby="snake-exit-title" hidden>
+                        <div class="exit-dialog">
+                            <p class="overlay-title exit-title" id="snake-exit-title">Leave game?</p>
+                            <div class="exit-dialog-actions">
+                                <button type="button" class="arcade-btn arcade-btn-danger" id="snake-exit-yes">Yes</button>
+                                <button type="button" class="arcade-btn arcade-btn-neutral" id="snake-exit-no">No</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="game-sidebar" aria-label="Game stats and controls">
+                    <div class="stats-panel">
+                        <div class="solo-stats-row snake-score-row">
+                            <svg class="px-svg icon-trophy" viewBox="0 0 16 15" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-trophy"></use></svg>
+                            <div class="stats-bar-wrap">
+                                <svg class="px-svg stats-bar icon-stats-green" id="snake-score-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Snake score" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="game-action-buttons">
+                        <button type="button" class="icon-btn game-ctrl-btn" id="snake-pause-btn" aria-pressed="false" aria-label="Pause game" title="Pause game">
+                            <svg class="px-svg icon-btn-pause icon-when-running" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-pause"></use></svg>
+                            <svg class="px-svg icon-btn-play icon-when-paused" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-play"></use></svg>
+                        </button>
+                        <button type="button" class="icon-btn game-ctrl-btn" id="snake-exit-btn" aria-label="Exit game" title="Exit game">
+                            <svg class="px-svg icon-btn-exit" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-exit"></use></svg>
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/icons.js"></script>
+    <script src="../js/games/Snake.js"></script>
+
+</body>
+</html>

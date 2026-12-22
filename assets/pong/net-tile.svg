@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 8" width="16" height="32" shape-rendering="crispEdges" role="img" aria-label="Net tile (repeat-y)">
+<title>Net tile (repeat-y)</title>
+<style>.o{fill:var(--px-outline,#1B1B2F)}.w{fill:var(--px-glyph,#FFFFFF)}.e{fill:var(--px-track,#EDEDF5)}.g{fill:var(--px-p1,#12A06B)}.b{fill:var(--px-p2,#3B5BDB)}.k{fill:var(--px-screen,#0B0B16)}</style>
+<path class="w" d="M0 0h4v1h-4zM0 1h4v1h-4zM0 2h4v1h-4zM0 3h4v1h-4z"/>
+</svg>

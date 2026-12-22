@@ -1,0 +1,18 @@
+.pong-viewport {
+    padding: var(--spacing-md);
+}
+
+.pong-stage {
+    gap: var(--spacing-md);
+}
+
+.pong-viewport .game-start-title {
+    color: var(--text-color);
+    text-shadow: 4px 4px 0 #3B5BDB;
+}
+
+@media (max-width: 640px) {
+    .pong-viewport {
+        padding: var(--spacing-sm);
+    }
+}

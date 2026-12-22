@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Memory</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/Memory.css">
+</head>
+
+<body>
+
+    <main class="vertical-container" data-screen="memory">
+
+        <h1 class="page-title" id="memory-page-title">Memory</h1>
+
+        <section class="arcade-card game-card memory-game-card" aria-label="Memory game interface">
+            <div class="game-layout">
+                <div class="game-viewport memory-viewport">
+                    <div class="game-stage memory-stage">
+                        <div class="game-status-bar" aria-live="polite">
+                            <img class="game-status-icon" src="../assets/memory/game%20assets/icon-match.svg" alt="">
+                            <span class="game-status-text" id="memory-status-text">LOADING CARDS...</span>
+                        </div>
+
+                        <div class="memory-board" id="memory-board" role="group" aria-label="Memory cards"></div>
+                    </div>
+
+                    <div class="viewport-overlay paused-overlay" id="memory-paused-overlay" hidden>
+                        <p class="overlay-title">PAUSED</p>
+                    </div>
+
+                    <div class="viewport-overlay exit-overlay" id="memory-exit-overlay" role="dialog" aria-modal="true" aria-labelledby="memory-exit-title" hidden>
+                        <div class="exit-dialog">
+                            <p class="overlay-title exit-title" id="memory-exit-title">Leave game?</p>
+                            <div class="exit-dialog-actions">
+                                <button type="button" class="arcade-btn arcade-btn-danger" id="memory-exit-yes">Yes</button>
+                                <button type="button" class="arcade-btn arcade-btn-neutral" id="memory-exit-no">No</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="game-sidebar" aria-label="Game stats and controls">
+                    <div class="stats-panel memory-solo-panel" id="memory-solo-panel">
+                        <div class="solo-stats-row">
+                            <svg class="px-svg icon-trophy" viewBox="0 0 16 15" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-trophy"></use></svg>
+                            <div class="stats-bar-wrap">
+                                <svg class="px-svg stats-bar icon-stats-green" id="memory-solo-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Memory pairs found" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-panel duo-stats-panel memory-duo-panel" id="memory-duo-panel" hidden>
+                        <div class="duo-stat-row is-active-turn" id="memory-p1-row">
+                            <div class="duo-player-identity">
+                                <span class="crown-slot">
+                                    <svg class="px-svg icon-crown" id="memory-p1-crown" viewBox="0 0 14 9" shape-rendering="crispEdges" aria-label="Leading player"><use href="#icon-crown"></use></svg>
+                                </span>
+                                <svg class="px-svg duo-player-icon icon-player-1" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-1"></use></svg>
+                                <span class="duo-player-name" id="memory-p1-name">Player 1</span>
+                            </div>
+                            <div class="stats-bar-wrap">
+                                <svg class="px-svg stats-bar icon-stats-green" id="memory-p1-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Player 1 pairs found" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                            </div>
+                        </div>
+
+                        <div class="duo-stat-row" id="memory-p2-row">
+                            <div class="duo-player-identity">
+                                <span class="crown-slot">
+                                    <svg class="px-svg icon-crown" id="memory-p2-crown" viewBox="0 0 14 9" shape-rendering="crispEdges" aria-label="Leading player"><use href="#icon-crown"></use></svg>
+                                </span>
+                                <svg class="px-svg duo-player-icon icon-player-2" viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-player-2"></use></svg>
+                                <span class="duo-player-name" id="memory-p2-name">Player 2</span>
+                            </div>
+                            <div class="stats-bar-wrap">
+                                <svg class="px-svg stats-bar icon-stats-blue" id="memory-p2-bar" viewBox="0 0 48 10" shape-rendering="crispEdges" role="progressbar" aria-label="Player 2 pairs found" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><use href="#icon-stats-bar"></use></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="game-action-buttons">
+                        <button type="button" class="icon-btn game-ctrl-btn" id="memory-pause-btn" aria-pressed="false" aria-label="Pause game" title="Pause game">
+                            <svg class="px-svg icon-btn-pause icon-when-running" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-pause"></use></svg>
+                            <svg class="px-svg icon-btn-play icon-when-paused" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-play"></use></svg>
+                        </button>
+                        <button type="button" class="icon-btn game-ctrl-btn" id="memory-exit-btn" aria-label="Exit game" title="Exit game">
+                            <svg class="px-svg icon-btn-exit" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="#icon-exit"></use></svg>
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/icons.js"></script>
+    <script src="../js/games/Memory.js"></script>
+
+</body>
+</html>
